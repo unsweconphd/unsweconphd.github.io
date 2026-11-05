@@ -1,6 +1,6 @@
 ---
 title: "Seminar schedule"
-reviewed: 2026-10-09
+reviewed: 2026-11-05
 eleventyNavigation:
   key: "Schedule"
   parent: "Seminars"
@@ -23,7 +23,7 @@ Fridays, 2–3 pm, in the Economics Seminar Room, Level 4, East Wing, UNSW Busin
 | 5 | 16 Oct | Joanna | Sydney | |
 | 6 | 23 Oct | Max | Dan | |
 | 7 | 30 Oct | Takeshi | Mert | |
-| 8 | 6 Nov | Mingkui | Yaxin | |
+| 8 | 6 Nov | Cancelled | — | |
 | 9 | 13 Nov | Zhuoran | Mingkui | |
 | 10 | 20 Nov | Yaxin | Danyue | |
 
