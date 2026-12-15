@@ -25,7 +25,8 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npm run build
+      # The check builds a clean _site and validates it before upload.
+      - run: npm run check
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
